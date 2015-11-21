@@ -1,1 +1,1 @@
-Hello world!
+각각의 incidents 마다 모든 category 확률 계산하여 출력
